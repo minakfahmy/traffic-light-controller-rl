@@ -12,6 +12,21 @@ args=parser.parse_args()
 args.output_dir.mkdir(parents=True,exist_ok=True)
 d=json.loads(args.results.read_text())
 plt.rcParams.update({'font.size':11,'axes.titlesize':12})
+if 'aggregate' in d:
+ names=['normal','heavy','imbalanced','time-varying']
+ fig,axes=plt.subplots(1,2,figsize=(8,4.8),sharey=True)
+ for ax,mode in zip(axes,['deterministic','sampled']):
+  means=[d['aggregate'][mode][name]['mean_reward'] for name in names]
+  sd=[d['aggregate'][mode][name]['sample_sd_across_training_seeds'] for name in names]
+  ax.bar(range(4),means,yerr=sd,capsize=4,color='#4c78a8' if mode=='deterministic' else '#e07b39',alpha=.8)
+  for seed,run in enumerate(d['runs']):
+   ax.scatter(np.arange(4)+(seed-1)*.08,[run['scenarios'][name][mode]['mean_reward'] for name in names],color='black',s=15,zorder=5)
+  ax.set_xticks(range(4),['Normal','Heavy','Imbalanced','Time-varying'],rotation=35,ha='right')
+  ax.set_title(mode.capitalize()+' actions');ax.set_ylabel('Mean test reward');ax.grid(axis='y',alpha=.2);ax.axhline(0,color='gray',linewidth=.6)
+ fig.suptitle('Mixed-scenario reevaluation after 300 training episodes',fontsize=13)
+ fig.tight_layout();fig.savefig(args.output_dir/'reinforce-mixed-evaluation.png',dpi=200);plt.close(fig)
+ raise SystemExit(0)
+
 colors=['#4c78a8','#e07b39']
 fig,axes=plt.subplots(1,2,figsize=(8,4.3),sharey=True)
 for ax,mode in zip(axes,['deterministic','sampled']):
