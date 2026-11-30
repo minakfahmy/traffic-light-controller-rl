@@ -1,0 +1,236 @@
+{
+  "deterministic": [
+    {
+      "seed": 801,
+      "mean_reward": -0.33338670697820044,
+      "steps": 720,
+      "mean_action_probabilities": [
+        0.2719087302684784,
+        0.2759152352809906,
+        0.31755495071411133,
+        0.13462059199810028
+      ],
+      "requested_action_counts": [
+        7,
+        361,
+        352,
+        0
+      ],
+      "observed_phase_counts": [
+        7,
+        358,
+        355,
+        0
+      ]
+    },
+    {
+      "seed": 802,
+      "mean_reward": -0.33465913760713867,
+      "steps": 720,
+      "mean_action_probabilities": [
+        0.27208778262138367,
+        0.2757028639316559,
+        0.3178374767303467,
+        0.13437175750732422
+      ],
+      "requested_action_counts": [
+        7,
+        361,
+        352,
+        0
+      ],
+      "observed_phase_counts": [
+        7,
+        358,
+        355,
+        0
+      ]
+    },
+    {
+      "seed": 803,
+      "mean_reward": -0.33287792878295697,
+      "steps": 720,
+      "mean_action_probabilities": [
+        0.27111461758613586,
+        0.27624398469924927,
+        0.3176337480545044,
+        0.13500727713108063
+      ],
+      "requested_action_counts": [
+        5,
+        361,
+        354,
+        0
+      ],
+      "observed_phase_counts": [
+        9,
+        358,
+        353,
+        0
+      ]
+    },
+    {
+      "seed": 804,
+      "mean_reward": -0.33355780677207675,
+      "steps": 720,
+      "mean_action_probabilities": [
+        0.2720196843147278,
+        0.27593597769737244,
+        0.3172733187675476,
+        0.13477088510990143
+      ],
+      "requested_action_counts": [
+        6,
+        361,
+        353,
+        0
+      ],
+      "observed_phase_counts": [
+        7,
+        358,
+        355,
+        0
+      ]
+    },
+    {
+      "seed": 805,
+      "mean_reward": -0.33284302310411856,
+      "steps": 720,
+      "mean_action_probabilities": [
+        0.27142059803009033,
+        0.2758331000804901,
+        0.31815963983535767,
+        0.13458660244941711
+      ],
+      "requested_action_counts": [
+        5,
+        361,
+        354,
+        0
+      ],
+      "observed_phase_counts": [
+        7,
+        358,
+        355,
+        0
+      ]
+    }
+  ],
+  "sampled": [
+    {
+      "seed": 801,
+      "mean_reward": -0.1047055234962692,
+      "steps": 720,
+      "mean_action_probabilities": [
+        0.2168099284172058,
+        0.24901947379112244,
+        0.3599582314491272,
+        0.17421230673789978
+      ],
+      "requested_action_counts": [
+        166,
+        177,
+        251,
+        126
+      ],
+      "observed_phase_counts": [
+        166,
+        191,
+        229,
+        134
+      ]
+    },
+    {
+      "seed": 802,
+      "mean_reward": -0.09822816367343123,
+      "steps": 720,
+      "mean_action_probabilities": [
+        0.21652673184871674,
+        0.25814083218574524,
+        0.3529221713542938,
+        0.172410249710083
+      ],
+      "requested_action_counts": [
+        179,
+        163,
+        258,
+        120
+      ],
+      "observed_phase_counts": [
+        169,
+        172,
+        254,
+        125
+      ]
+    },
+    {
+      "seed": 803,
+      "mean_reward": -0.1094481845327397,
+      "steps": 720,
+      "mean_action_probabilities": [
+        0.22109617292881012,
+        0.25023066997528076,
+        0.3593442738056183,
+        0.1693287342786789
+      ],
+      "requested_action_counts": [
+        143,
+        178,
+        265,
+        134
+      ],
+      "observed_phase_counts": [
+        151,
+        196,
+        243,
+        130
+      ]
+    },
+    {
+      "seed": 804,
+      "mean_reward": -0.10375206218825966,
+      "steps": 720,
+      "mean_action_probabilities": [
+        0.21995268762111664,
+        0.2498532384634018,
+        0.3595198392868042,
+        0.17067433893680573
+      ],
+      "requested_action_counts": [
+        143,
+        193,
+        255,
+        129
+      ],
+      "observed_phase_counts": [
+        148,
+        191,
+        248,
+        133
+      ]
+    },
+    {
+      "seed": 805,
+      "mean_reward": -0.10618244040241957,
+      "steps": 720,
+      "mean_action_probabilities": [
+        0.21443301439285278,
+        0.256253182888031,
+        0.35669004917144775,
+        0.1726239174604416
+      ],
+      "requested_action_counts": [
+        141,
+        180,
+        274,
+        125
+      ],
+      "observed_phase_counts": [
+        178,
+        184,
+        241,
+        117
+      ]
+    }
+  ]
+}

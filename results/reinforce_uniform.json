@@ -1,0 +1,335 @@
+{
+  "agent": "reinforce",
+  "changed_parameter": "policy_weighting",
+  "original_policy_weighting": "discounted",
+  "candidate_policy_weighting": "uniform",
+  "original_policy_lr": 0.0005,
+  "candidate_policy_lr": 0.0005,
+  "gamma": 0.95,
+  "episodes": 300,
+  "num_seconds": 3600,
+  "checkpoint_interval": 25,
+  "validation_seeds": [
+    601,
+    602,
+    603
+  ],
+  "test_seeds": [
+    801,
+    802,
+    803,
+    804,
+    805
+  ],
+  "runs": [
+    {
+      "training_seed": 0,
+      "selected_episode": 300,
+      "validation_reward": -0.12609235310890823,
+      "checkpoint_sha256": "1e7430b151514e95c875c65920b3f7f920d25d47bb4826907ac54b533cc0bca8",
+      "modes": {
+        "deterministic": {
+          "original_mean_reward": -0.4307832733226358,
+          "candidate_mean_reward": -0.12767951491974036,
+          "episode_rewards": [
+            -0.12494094444164892,
+            -0.12631049176157488,
+            -0.12676546416969983,
+            -0.13068296180747752,
+            -0.12969771241830066
+          ],
+          "observed_phase_counts": [
+            [
+              353,
+              38,
+              291,
+              38
+            ],
+            [
+              349,
+              42,
+              291,
+              38
+            ],
+            [
+              348,
+              42,
+              292,
+              38
+            ],
+            [
+              352,
+              40,
+              292,
+              36
+            ],
+            [
+              354,
+              40,
+              288,
+              38
+            ]
+          ]
+        },
+        "sampled": {
+          "original_mean_reward": -0.09004596723919109,
+          "candidate_mean_reward": -0.04071884533920022,
+          "episode_rewards": [
+            -0.03888842005531421,
+            -0.04182260479041917,
+            -0.04302511922932846,
+            -0.03920430031626756,
+            -0.040653782304671704
+          ],
+          "observed_phase_counts": [
+            [
+              252,
+              105,
+              254,
+              109
+            ],
+            [
+              279,
+              98,
+              264,
+              79
+            ],
+            [
+              263,
+              110,
+              253,
+              94
+            ],
+            [
+              251,
+              120,
+              243,
+              106
+            ],
+            [
+              266,
+              95,
+              259,
+              100
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "training_seed": 1,
+      "selected_episode": 250,
+      "validation_reward": -0.03758672256327681,
+      "checkpoint_sha256": "643e91d2aee2b8649aed88a2cf2f5a1554d616887a723037456266c2702270e5",
+      "modes": {
+        "deterministic": {
+          "original_mean_reward": -0.16659053147206987,
+          "candidate_mean_reward": -0.03820930734236476,
+          "episode_rewards": [
+            -0.03736105636532724,
+            -0.036880603871621835,
+            -0.04148450589483964,
+            -0.03669244435964673,
+            -0.03862792622038835
+          ],
+          "observed_phase_counts": [
+            [
+              287,
+              44,
+              315,
+              74
+            ],
+            [
+              287,
+              47,
+              312,
+              74
+            ],
+            [
+              283,
+              46,
+              313,
+              78
+            ],
+            [
+              285,
+              46,
+              313,
+              76
+            ],
+            [
+              287,
+              46,
+              313,
+              74
+            ]
+          ]
+        },
+        "sampled": {
+          "original_mean_reward": -0.16079898518788754,
+          "candidate_mean_reward": -0.04969094257796265,
+          "episode_rewards": [
+            -0.04420360958754759,
+            -0.04863613983517558,
+            -0.049500992179972454,
+            -0.052442631660115806,
+            -0.05367133962700184
+          ],
+          "observed_phase_counts": [
+            [
+              226,
+              116,
+              267,
+              111
+            ],
+            [
+              220,
+              130,
+              265,
+              105
+            ],
+            [
+              230,
+              128,
+              267,
+              95
+            ],
+            [
+              218,
+              129,
+              269,
+              104
+            ],
+            [
+              228,
+              120,
+              261,
+              111
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "training_seed": 2,
+      "selected_episode": 300,
+      "validation_reward": -0.11706034709292899,
+      "checkpoint_sha256": "d6ad22e47dc0d4b7ed589571762b8e7c55fca91cc7b0230980f18d646481e907",
+      "modes": {
+        "deterministic": {
+          "original_mean_reward": -0.18580425656623262,
+          "candidate_mean_reward": -0.11666942725193871,
+          "episode_rewards": [
+            -0.11688510234433096,
+            -0.11789105612304802,
+            -0.11841329595710541,
+            -0.1136259518777571,
+            -0.11653172995745203
+          ],
+          "observed_phase_counts": [
+            [
+              304,
+              36,
+              338,
+              42
+            ],
+            [
+              301,
+              40,
+              339,
+              40
+            ],
+            [
+              302,
+              38,
+              338,
+              42
+            ],
+            [
+              301,
+              38,
+              339,
+              42
+            ],
+            [
+              303,
+              38,
+              339,
+              40
+            ]
+          ]
+        },
+        "sampled": {
+          "original_mean_reward": -0.0604152193978057,
+          "candidate_mean_reward": -0.0441735489105822,
+          "episode_rewards": [
+            -0.042253596798000635,
+            -0.04824083450745568,
+            -0.048592765449493175,
+            -0.03896414686965938,
+            -0.04281640092830213
+          ],
+          "observed_phase_counts": [
+            [
+              236,
+              103,
+              262,
+              119
+            ],
+            [
+              238,
+              101,
+              285,
+              96
+            ],
+            [
+              244,
+              97,
+              273,
+              106
+            ],
+            [
+              242,
+              92,
+              268,
+              118
+            ],
+            [
+              238,
+              90,
+              285,
+              107
+            ]
+          ]
+        }
+      }
+    }
+  ],
+  "deterministic": {
+    "original_mean": -0.2610593537869794,
+    "candidate_mean": -0.09418608317134794,
+    "original_sample_sd": 0.14729884064346188,
+    "candidate_sample_sd": 0.04878888276820188,
+    "paired_changes": [
+      0.3031037584028954,
+      0.1283812241297051,
+      0.0691348293142939
+    ]
+  },
+  "sampled": {
+    "original_mean": -0.10375339060829478,
+    "candidate_mean": -0.04486111227591502,
+    "original_sample_sd": 0.05157659546843305,
+    "candidate_sample_sd": 0.0045253938780467455,
+    "paired_changes": [
+      0.04932712189999087,
+      0.11110804260992489,
+      0.016241670487223497
+    ]
+  },
+  "route_sha256": "432605ec720116d354d522aa0c3b9c05d82cb0a5b245870159fc4c2e1318fdfa",
+  "policy_weighting": "uniform",
+  "interpretation": "Equal decision weighting with discounted reward-to-go; differs from the original gamma-to-timestep policy weighting.",
+  "baseline_reference_deterministic_mean": -0.06325763991003365,
+  "training_runs_complete": true
+}
