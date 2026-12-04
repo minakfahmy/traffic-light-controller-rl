@@ -1,0 +1,44 @@
+{
+  "agent": "reinforce",
+  "route_file": null,
+  "route_files": [
+    "networks/two-way-single-intersection/scenario-normal.rou.xml",
+    "networks/two-way-single-intersection/scenario-heavy.rou.xml",
+    "networks/two-way-single-intersection/scenario-imbalanced.rou.xml",
+    "networks/two-way-single-intersection/scenario-time-varying.rou.xml"
+  ],
+  "eval_seeds": [
+    601
+  ],
+  "output_dir": "results/reinforce/mixed_1200/seed0",
+  "episodes": 1200,
+  "num_seconds": 3600,
+  "eval_interval": 25,
+  "seed": 0,
+  "gamma": 0.95,
+  "policy_lr": 0.0005,
+  "policy_weighting": "uniform",
+  "routes": [
+    {
+      "path": "networks/two-way-single-intersection/scenario-normal.rou.xml",
+      "sha256": "432605ec720116d354d522aa0c3b9c05d82cb0a5b245870159fc4c2e1318fdfa"
+    },
+    {
+      "path": "networks/two-way-single-intersection/scenario-heavy.rou.xml",
+      "sha256": "1a0d0b75726c52afb61243f5b8176d1c7a0fb9af0086c32f1334bc484d96bd5c"
+    },
+    {
+      "path": "networks/two-way-single-intersection/scenario-imbalanced.rou.xml",
+      "sha256": "5f125c1c6f95eb49d09869bcfa3c812ce3e74cbdcf5cd389ee5c9989eb546202"
+    },
+    {
+      "path": "networks/two-way-single-intersection/scenario-time-varying.rou.xml",
+      "sha256": "5351a063a1b2050d70cae4e6100c7c7e616734654629b0ba4c4cd2081c24cd78"
+    }
+  ],
+  "cycle_start_index": 1,
+  "network_sha256": "a5fea917c3908630cf60d5eaea433fec222caaba9390b95c6e2b3cfbc6a92eef",
+  "evaluation_seeds": [
+    601
+  ]
+}

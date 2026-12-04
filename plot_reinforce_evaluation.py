@@ -23,7 +23,7 @@ if 'aggregate' in d:
    ax.scatter(np.arange(4)+(seed-1)*.08,[run['scenarios'][name][mode]['mean_reward'] for name in names],color='black',s=15,zorder=5)
   ax.set_xticks(range(4),['Normal','Heavy','Imbalanced','Time-varying'],rotation=35,ha='right')
   ax.set_title(mode.capitalize()+' actions');ax.set_ylabel('Mean test reward');ax.grid(axis='y',alpha=.2);ax.axhline(0,color='gray',linewidth=.6)
- fig.suptitle('Mixed-scenario reevaluation after 300 training episodes',fontsize=13)
+ fig.suptitle(f"Mixed-scenario reevaluation after {d.get('episodes', 300)} training episodes",fontsize=13)
  fig.tight_layout();fig.savefig(args.output_dir/'reinforce-mixed-evaluation.png',dpi=200);plt.close(fig)
  raise SystemExit(0)
 
