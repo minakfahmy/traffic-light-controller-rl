@@ -1,0 +1,20 @@
+{
+  "route_file": "networks/two-way-single-intersection/scenario-normal.rou.xml",
+  "output_dir": "results/reinforce_baseline/normal/seed0",
+  "episodes": 300,
+  "num_seconds": 3600,
+  "eval_interval": 25,
+  "seed": 0,
+  "policy_weighting": "discounted",
+  "route_sha256": "432605ec720116d354d522aa0c3b9c05d82cb0a5b245870159fc4c2e1318fdfa",
+  "evaluation_seeds": [
+    601,
+    602,
+    603
+  ],
+  "gamma": 0.95,
+  "policy_lr": 0.0005,
+  "value_lr": 0.001,
+  "agent": "reinforce_baseline",
+  "selected_episode": 275
+}
